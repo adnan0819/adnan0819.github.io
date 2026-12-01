@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adnan Firoze</title>
+<meta name="description" content="Adnan Firoze, PhD candidate in Computer Science at Purdue University. Computer vision for dense, abutting objects across satellite, aerial, drone, and synthetic imagery.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Adnan Firoze</a>
+    <ul>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#journalism">Journalism</a></li>
+      <li><a href="cv.pdf">CV</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap" id="top">
+
+  <!-- ===== Intro ===== -->
+  <header class="intro">
+    <!-- Replace img/headshot.jpg with your photo (square crop works best). -->
+    <img class="photo" src="img/headshot.jpg" alt="Adnan Firoze">
+    <div>
+      <h1>Adnan Firoze</h1>
+      <p class="role">PhD Candidate in Computer Science, Purdue University</p>
+      <span class="market">Expecting PhD in Spring 2027</span>
+      <p>I build computer vision methods for dense, abutting objects. These are scenes where many similar objects touch or overlap, e.g., tree crowns, homes in informal settlements, vehicles, and crowds. My methods segment, count, and track each object across satellite, aerial, drone, and synthetic imagery. They power <a href="https://utree.org">UTREE</a>, an NSF-funded cyberinfrastructure that maps about 278 million individual trees in 330 U.S. cities.</p>
+      <p>I work in the Computer Graphics and Visualization (CGV) Lab and the Urb-X lab, advised by Daniel Aliaga. I hold a dual M.S. in Journalism and Computer Science from Columbia University. I taught as a lecturer at North South University, Bangladesh, and I have been doing research since 2011.</p>
+      <div class="links">
+        <a href="mailto:afiroze@purdue.edu">Email</a>
+        <a href="cv.pdf">CV</a>
+        <a href="https://scholar.google.com/citations?user=Yatk4KgAAAAJ">Google Scholar</a>
+        <a href="https://github.com/adnan0819">GitHub</a>
+        <a href="https://orcid.org/0000-0002-2751-009X">ORCID</a>
+        <a href="https://www.linkedin.com/in/adnanfiroze">LinkedIn</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="featured">
+    <div class="video">
+      <iframe src="https://player.vimeo.com/video/1172207562?title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" title="Where Are the City Trees? CACM video" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+    </div>
+    <div>
+      <p class="venue">Featured <span class="badge">CACM cover story</span></p>
+      <h3>Where Are the City Trees?</h3>
+      <p>Communications of the ACM produced this video about our April 2026 cover story. My advisor, Daniel Aliaga, introduces the project. I explain the technical ideas and the intuition behind them.</p>
+      <div class="btns">
+        <a href="https://cacm.acm.org/research/where-are-the-city-trees-monitoring-urban-trees-across-the-u-s-using-generative-ai/">Read the article</a>
+        <a href="https://utree.org">UTREE</a>
+      </div>
+    </div>
+  </div>
+
+  <figure>
+    <img src="img/figure1.webp" alt="Overview of my research: segmenting dense touching objects, the UTREE national tree inventory, tree counts against income, and use by cities." loading="eager">
+    <figcaption>Overview of my research. (a) Three works on segmenting dense, touching objects. Tree crowns are separated by their motion across UAV video frames (CVPR 2023). Abutting building roofs are separated with shape priors (AAAI 2026). Ongoing work trains on synthetic data so that object classes inform each other without manual labels. (b) The UTREE web tool locates 278 million individual trees in 330 U.S. cities and serves them to planners. (c) Tree density against median income across 403 Chicago census tracts. Nationally, a city's tree count rises with its per capita income (CACM 2026). (d) Tree counts before (2,792) and after (747) the 2018 Camp Fire in Paradise, CA (CACM 2026).</figcaption>
+  </figure>
+
+  <!-- ===== News ===== -->
+  <section id="news">
+    <h2>News</h2>
+    <ul class="news">
+      <li><span class="date">Apr 2026</span><span>Our paper on monitoring urban trees across the U.S. is the <a href="https://cacm.acm.org/research/where-are-the-city-trees-monitoring-urban-trees-across-the-u-s-using-generative-ai/">cover story</a> of <em>Communications of the ACM</em>. CACM also produced a <a href="https://vimeo.com/1172207562">video</a> about the work.</span></li>
+      <li><span class="date">2026</span><span>Our paper on building instance segmentation for dense urban settlements appears at AAAI 2026.</span></li>
+      <li><span class="date">2024</span><span>Invited talk at the Mini Symposium for the Integrated Digital Forestry Initiative, Purdue University.</span></li>
+      <li><span class="date">2023</span><span>Our paper on tree instance segmentation with a temporal contour graph appears at CVPR 2023.</span></li>
+    </ul>
+  </section>
+
+  <!-- ===== Research ===== -->
+  <section id="research">
+    <h2>Research</h2>
+    <p class="lead">Models can now recognize almost anything in an image. Yet they still break down when many similar objects abut or overlap. In such scenes, instance boundaries are often invisible, and detectors merge neighbors or split single objects. One idea runs through my work. When appearance cannot separate instances, other structure in the world can.</p>
+    <ul class="plain">
+      <li>Seasonal change separates trees from roofs and roads. A moving camera reveals the boundaries between crowns (TVC 2022, CVPR 2023).</li>
+      <li>Regular shapes and arrangements separate buildings that share walls (AAAI 2026).</li>
+      <li>Neighboring classes constrain one another when segmented jointly. Synthetic scenes can replace manual labels (ongoing work).</li>
+    </ul>
+    <h4>A simple intuition for complex vision problems</h4>
+    <figure>
+      <img src="img/cvpr2023-merge.webp" alt="An input tree crown is cut into contours, the contours become nodes of a graph, edges are classified as merge or not, and merged nodes form one output mask." loading="lazy">
+      <figcaption>Cut the image into small regions, then learn which regions belong together. Each region becomes a node in a graph. A graph network decides for each pair of neighbors whether they are parts of the same object. Merging the accepted pairs gives one outline per object. Shown here for a tree crown (CVPR 2023).</figcaption>
+    </figure>
+    <p>Rather than detect objects directly, most of my methods follow this idea. Each work then adds its own cue. For tree crowns it is the way occlusion shifts as a drone moves. For buildings it is a small set of parameterized shapes and the relations between neighbors. For several classes at once, it is the way each class constrains the others.</p>
+    <p>The output is one polygon per instance. Counts, sizes, and change over time follow from it. The methods are object-agnostic. Trees, buildings, and vehicles are examples, not the whole scope.</p>
+
+    <h4>Selected work</h4>
+
+    <article class="project">
+      <img src="img/cacm2026.webp" alt="Map of 330 U.S. cities by tree density and the share of trees by land use in each region." loading="lazy">
+      <div>
+        <h3>Where Are the City Trees? Monitoring Urban Trees across the U.S. Using Generative AI</h3>
+        <p class="venue">Communications of the ACM, April 2026 <span class="badge">Cover story</span></p>
+        <p>Tree inventories have long been a luxury. Manual surveys are costly, and they miss the trees on private land. We built a system that locates individual trees in every U.S. city with more than 100,000 residents. Monthly satellite imagery separates trees from their surroundings by how they change with the seasons. Generative models trained on procedurally generated city layouts then supply what a single overhead view cannot show. The inventory covers about 278 million trees in 330 cities. Count accuracy averages 92.5% across 19 validation cities. This work is the core of UTREE, which the City of Milwaukee, the Morton Arboretum, and the City of Sewanee use for tree inventory. Gary, Indiana used it for disaster response.</p>
+        <div class="btns">
+          <a href="https://doi.org/10.1145/3762636">Paper</a>
+          <a href="https://cacm.acm.org/research/where-are-the-city-trees-monitoring-urban-trees-across-the-u-s-using-generative-ai/">CACM article</a>
+          <a href="https://vimeo.com/1172207562">Video</a>
+          <a href="https://utree.org">UTREE</a>
+          <a href="https://doi.org/10.4231/7AK0-1P48">Dataset</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <img src="img/aaai2026.webp" alt="Method overview for building instance segmentation in dense informal settlements, with average precision of baselines and ours." loading="lazy">
+      <div>
+        <h3>Building Instance Segmentation for Dense Urban Settlements</h3>
+        <p class="venue">AAAI 2026</p>
+        <p>More than a quarter of the world's urban population lives in informal settlements. Widely used footprint datasets largely miss these places. Neighboring roofs share walls, so there is often no edge between them. Our method relies on the regularity of buildings. Nearly every outline fits one of a few parameterized shapes, and neighbors tend to be parallel and aligned. A graph network encodes these shapes and relations and refines an initial oversegmentation into individual buildings. On 23,984 buildings we labeled across Brazil, Mexico, Pakistan, India, and Kenya, it reaches 82.1 AP. The strongest of ten baselines reaches 72.2.</p>
+        <div class="btns">
+          <a href="https://doi.org/10.1609/aaai.v40i45.41187">Paper</a>
+          <a href="https://github.com/adnan0819/UDOS">Code and data</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <img src="img/cvpr2023.webp" alt="UAV view of a dense forest, the human annotation, and our tree instance segmentation." loading="lazy">
+      <div>
+        <h3>Tree Instance Segmentation with Temporal Contour Graph</h3>
+        <p class="venue">CVPR 2023</p>
+        <p>In summer, neighboring tree crowns look nearly identical, so color and texture cannot tell them apart. Motion can. As a drone moves, each crown occludes its neighbors differently. These changing occlusions reveal boundaries that no single frame shows. Our method builds a contour graph over image regions and learns which regions belong to the same tree. On UAV video captured at Purdue's Martell Forest, it reaches 89.8% count accuracy. We released labeled sequences covering 6,527 trees.</p>
+        <div class="btns">
+          <a href="https://openaccess.thecvf.com/content/CVPR2023/html/Firoze_Tree_Instance_Segmentation_With_Temporal_Contour_Graph_CVPR_2023_paper.html">Paper</a>
+          <a href="https://openaccess.thecvf.com/content/CVPR2023/supplemental/Firoze_Tree_Instance_Segmentation_CVPR_2023_supplemental.pdf">Supplement</a>
+          <a href="https://doi.org/10.1109/CVPR52729.2023.00218">DOI</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <img src="img/tvc2022.webp" alt="Twelve monthly satellite snapshots, segmentation and clustering of vegetation, and the resulting tree localization." loading="lazy">
+      <div>
+        <h3>Urban Tree Generator: Spatio-Temporal and Generative Deep Learning for Urban Tree Localization and Modeling</h3>
+        <p class="venue">The Visual Computer, 2022</p>
+        <p>From above, tree canopy blends into grass, shadow, and other vegetation. Time resolves much of this ambiguity, because vegetation changes with the seasons while roads and roofs do not. Urban Tree Generator segments vegetation from 12 monthly satellite snapshots and clusters it into urban vegetation types. A generative model guided by procedural rule sets then places individual trees. This work was the basis of the first iteration of UTREE.</p>
+        <div class="btns">
+          <a href="https://doi.org/10.1007/s00371-022-02526-x">Paper</a>
+          <a href="https://github.com/adnan0819/Urban-Tree-Generator">Code</a>
+        </div>
+      </div>
+    </article>
+
+    <h4>Ongoing work</h4>
+    <article class="project">
+      <img src="img/ongoing-multiclass.webp" alt="Synthetic training tiles with automatic labels, our method on a superpixel graph, and results on real aerial imagery of Austin and Denver compared with SAM 3." loading="lazy">
+      <div>
+        <h3>Joint Multi-Class Instance Segmentation from Synthetic Data</h3>
+        <p class="venue">Under review</p>
+        <p>Segmenting one class at a time leaves a blind spot. A tree model never sees the roof its crown overhangs, and labeling every class in every city is costly. This work segments trees, buildings, and vehicles jointly on one superpixel graph, so that each class informs the others. It trains only on synthetic scenes that our generators render with exact labels. On real aerial imagery, it outperforms strong baselines, including SAM 3.</p>
+      </div>
+    </article>
+    <ul class="plain">
+      <li><strong>Urban Tree Crown Instance Segmentation.</strong> A graph-based, shade-aware method that separates individual tree crowns in aerial imagery.</li>
+    </ul>
+
+    <h4>Future directions</h4>
+    <ul class="plain">
+      <li>Tracking dense instances over time in satellite and UAV video, traffic, and crowds. The aim is aggregate counts and flows, not the identification of individuals.</li>
+      <li>Learning without manual labels through synthetic supervision, and closing the gap between simulation and reality.</li>
+      <li>Inverse planning, e.g., where new trees could go to cool a neighborhood by a target amount.</li>
+      <li>Grounding vision-language models in object-level representations so that their counts can be checked.</li>
+      <li>Mapping under-mapped places such as informal settlements, with repeated monitoring over time.</li>
+    </ul>
+  </section>
+
+  <!-- ===== Publications ===== -->
+  <!-- Author order checked against DBLP and publisher pages (Dec 2026). -->
+  <section id="publications">
+    <h2>Publications</h2>
+    <p class="pa" style="margin-top:-8px">Full list on <a href="https://scholar.google.com/citations?user=Yatk4KgAAAAJ">Google Scholar</a>.</p>
+    <ol class="pubs">
+      <li><span class="pt">Where Are the City Trees? Monitoring Urban Trees across the U.S. Using Generative AI.</span><br>
+        <span class="pa"><b>Adnan Firoze</b>, Akshaj Uppala, Lindsay Darling, Raymond A. Yeh, Bedrich Benes, Brady Hardiman, Songlin Fei, Daniel Aliaga.</span><br>
+        <span class="pv">Communications of the ACM</span> 69(4):50&ndash;59, 2026. Cover story.
+        <span class="pl"><a href="https://doi.org/10.1145/3762636">DOI</a><a href="https://vimeo.com/1172207562">Video</a><a href="https://doi.org/10.4231/7AK0-1P48">Dataset</a></span></li>
+      <li><span class="pt">Building Instance Segmentation for Dense Urban Settlements.</span><br>
+        <span class="pa"><b>Adnan Firoze</b>, Raymond A. Yeh, Daniel Aliaga.</span><br>
+        <span class="pv">AAAI Conference on Artificial Intelligence (AAAI)</span>, 2026.
+        <span class="pl"><a href="https://doi.org/10.1609/aaai.v40i45.41187">DOI</a><a href="https://github.com/adnan0819/UDOS">Code</a></span></li>
+      <li><span class="pt">Application of Multi-Temporal Satellite Imagery for Urban Tree Species Identification.</span><br>
+        <span class="pa">Bina Thapa, Lindsay Darling, Dennis Heejoon Choi, Christopher Ardohain, <b>Adnan Firoze</b>, Daniel Aliaga, Brady Hardiman, Songlin Fei.</span><br>
+        <span class="pv">Urban Forestry &amp; Urban Greening</span> 98:128409, 2024.
+        <span class="pl"><a href="https://doi.org/10.1016/j.ufug.2024.128409">DOI</a></span></li>
+      <li><span class="pt">Tree Instance Segmentation with Temporal Contour Graph.</span><br>
+        <span class="pa"><b>Adnan Firoze</b>, Cameron Wingren, Raymond A. Yeh, Bedrich Benes, Daniel Aliaga.</span><br>
+        <span class="pv">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</span>, 2023.
+        <span class="pl"><a href="https://openaccess.thecvf.com/content/CVPR2023/html/Firoze_Tree_Instance_Segmentation_With_Temporal_Contour_Graph_CVPR_2023_paper.html">Paper</a><a href="https://doi.org/10.1109/CVPR52729.2023.00218">DOI</a></span></li>
+      <li><span class="pt">Urban Tree Generator: Spatio-Temporal and Generative Deep Learning for Urban Tree Localization and Modeling.</span><br>
+        <span class="pa"><b>Adnan Firoze</b>, Bedrich Benes, Daniel Aliaga.</span><br>
+        <span class="pv">The Visual Computer</span> 38(9):3327&ndash;3339, 2022.
+        <span class="pl"><a href="https://doi.org/10.1007/s00371-022-02526-x">DOI</a><a href="https://github.com/adnan0819/Urban-Tree-Generator">Code</a></span></li>
+      <li><span class="pt">Machine Learning for Predicting Landslide Risk of Rohingya Refugee Camp Infrastructure.</span><br>
+        <span class="pa">Nahian Ahmed, <b>Adnan Firoze</b>, Rashedur M. Rahman.</span><br>
+        <span class="pv">Journal of Information and Telecommunication</span> 4(2):175&ndash;198, 2020.</li>
+      <li><span class="pt">CAE: Towards Crowd Anarchism Exploration.</span><br>
+        <span class="pa">Mayamin Hamid Raha, Tonmoay Deb, Mahieyin Rahmun, Shahriar Ali Bijoy, <b>Adnan Firoze</b>, Mohammad Ashrafuzzaman Khan.</span><br>
+        <span class="pv">IEEE International Conference on Machine Learning and Applications (ICMLA)</span>, 2020.
+        <span class="pl"><a href="https://doi.org/10.1109/ICMLA51294.2020.00093">DOI</a></span></li>
+      <li><span class="pt">An Algorithmic Approach to Estimate Cognitive Aesthetics of Images Relative to Ground Truth of Human Psychology through a Large User Study.</span><br>
+        <span class="pa">Tousif Osman, Shahreen Shahjahan Psyche, Tonmoay Deb, <b>Adnan Firoze</b>, Rashedur M. Rahman.</span><br>
+        <span class="pv">Journal of Information and Telecommunication</span> 3(2):156&ndash;179, 2019.</li>
+      <li><span class="pt">A Step towards Information Extraction: Named Entity Recognition in Bangla Using Deep Learning.</span><br>
+        <span class="pa">Redwanul Karim, M. A. Muhiminul Islam, Sazid Rahman Simanto, Saif Ahmed Chowdhury, Kalyan Roy, Adnan Al Neon, Md. Sajid Hasan, <b>Adnan Firoze</b>, Rashedur M. Rahman.</span><br>
+        <span class="pv">Journal of Intelligent &amp; Fuzzy Systems</span> 37(6):7401&ndash;7413, 2019.
+        <span class="pl"><a href="https://doi.org/10.3233/JIFS-179349">DOI</a></span></li>
+      <li><span class="pt">Oboyob: A Sequential-Semantic Bengali Image Captioning Engine.</span><br>
+        <span class="pa">Tonmoay Deb, Mohammad Zariff Ahsham Ali, Sanchita Bhowmik, <b>Adnan Firoze</b>, Syed Shahir Ahmed, Muhammad Abeer Tahmeed, N. S. M. Rezaur Rahman, Rashedur M. Rahman.</span><br>
+        <span class="pv">Journal of Intelligent &amp; Fuzzy Systems</span> 37(6):7427&ndash;7439, 2019.
+        <span class="pl"><a href="https://doi.org/10.3233/JIFS-179351">DOI</a></span></li>
+      <li><span class="pt">Fusion of BWM and AHP MCDM Methods to Choose the Most Suitable Secondary School for an Individual in the Context of Bangladesh.</span><br>
+        <span class="pa">N. S. M. Rezaur Rahman, Md. Abdul Ahad Chowdhury, <b>Adnan Firoze</b>, Rashedur M. Rahman.</span><br>
+        <span class="pv">Vietnam Journal of Computer Science</span> 6(3):311&ndash;328, 2019.</li>
+      <li><span class="pt">Scoring Photographic Rule of Thirds in a Large MIRFLICKR Dataset: A Showdown Between Machine Perception and Human Perception of Image Aesthetics.</span><br>
+        <span class="pa"><b>Adnan Firoze</b>, Tousif Osman, Shahreen Shahjahan Psyche, Rashedur M. Rahman.</span><br>
+        <span class="pv">Asian Conference on Intelligent Information and Database Systems (ACIIDS)</span>, 2018.
+        <span class="pl"><a href="https://doi.org/10.1007/978-3-319-75417-8_44">DOI</a></span></li>
+      <li><span class="pt">Face Recognition Time Reduction Based on Partitioned Faces without Compromising Accuracy and a Review of State-of-the-Art Face Recognition Approaches.</span><br>
+        <span class="pa"><b>Adnan Firoze</b>, Tonmoay Deb.</span><br>
+        <span class="pv">International Conference on Image and Graphics Processing (ICIGP)</span>, 2018.</li>
+      <li><span class="pt">Machine Cognition of Violence in Videos Using Novel Outlier-Resistant VLAD.</span><br>
+        <span class="pa">Tonmoay Deb, Aziz Arman, <b>Adnan Firoze</b>.</span><br>
+        <span class="pv">IEEE International Conference on Machine Learning and Applications (ICMLA)</span>, 2018.
+        <span class="pl"><a href="https://doi.org/10.1109/ICMLA.2018.00161">DOI</a></span></li>
+      <li><span class="pt">A Traffic Jam Prediction Model for Dynamic Routes Using Global Positioning Systems Data from Vehicles at Different Times of the Day.</span><br>
+        <span class="pa">Koushik Roy, Abdullah Al Imam, Nur Islam, <b>Adnan Firoze</b>.</span><br>
+        <span class="pv">SCIS&amp;ISIS</span>, 2018.
+        <span class="pl"><a href="https://doi.org/10.1109/SCIS-ISIS.2018.00061">DOI</a></span></li>
+      <li><span class="pt">Deep Learning and Data Balancing Approaches in Mining Hospital Surveillance Data.</span><br>
+        <span class="pa"><b>Adnan Firoze</b>, Tonmoay Deb, Rashedur M. Rahman.</span><br>
+        <span class="pv">Handbook of Research on Emerging Perspectives on Healthcare Information Systems and Informatics</span>, IGI Global, 2018.
+        <span class="pl"><a href="https://doi.org/10.4018/978-1-5225-5460-8.ch008">DOI</a></span></li>
+      <li><span class="pt">Critical Condition Classification of Patients from ICDDR,B Hospital Surveillance Data.</span><br>
+        <span class="pa"><b>Adnan Firoze</b>, Rashedur M. Rahman.</span><br>
+        <span class="pv">International Journal of Advanced Intelligence Paradigms</span> 9(4):347&ndash;369, 2017.
+        <span class="pl"><a href="https://doi.org/10.1504/IJAIP.2017.10004795">DOI</a></span></li>
+      <li><span class="pt">Mining ICDDR,B Hospital Surveillance Data and Exhibiting Strategies for Balancing Large Unbalanced Datasets.</span><br>
+        <span class="pa"><b>Adnan Firoze</b>, Rashedur M. Rahman.</span><br>
+        <span class="pv">International Journal of Healthcare Information Systems and Informatics</span> 10(1):39&ndash;66, 2015.
+        <span class="pl"><a href="https://doi.org/10.4018/IJHISI.2015010103">DOI</a></span></li>
+      <li><span class="pt">Mining ICDDR,B Hospital Surveillance Data Using Locally Linear Embedding Based SMOTE Algorithm and Multilayer Perceptron.</span><br>
+        <span class="pa"><b>Adnan Firoze</b>, Rashedur M. Rahman.</span><br>
+        <span class="pv">Asian Conference on Intelligent Information and Database Systems (ACIIDS)</span>, 2015.
+        <span class="pl"><a href="https://doi.org/10.1007/978-3-319-15702-3_39">DOI</a></span></li>
+      <li><span class="pt">Bangla User Adaptive Word Speech Recognition: Approaches and Comparisons.</span><br>
+        <span class="pa"><b>Adnan Firoze</b>, M. Shamsul Arifin, Rashedur M. Rahman.</span><br>
+        <span class="pv">International Journal of Fuzzy System Applications</span> 3(3):1&ndash;36, 2013.
+        <span class="pl"><a href="https://doi.org/10.4018/ijfsa.2013070101">DOI</a></span></li>
+      <li><span class="pt">Dermatological Disease Diagnosis Using Color-Skin Images.</span><br>
+        <span class="pa">M. Shamsul Arifin, Muhammad Golam Kibria, <b>Adnan Firoze</b>, M. Ashraful Amin, Hong Yan.</span><br>
+        <span class="pv">International Conference on Machine Learning and Cybernetics (ICMLC)</span>, 2012.
+        <span class="pl"><a href="https://doi.org/10.1109/ICMLC.2012.6359626">DOI</a></span></li>
+      <li><span class="pt">Bangla Isolated Word Speech Recognition.</span><br>
+        <span class="pa"><b>Adnan Firoze</b>, M. Shamsul Arifin, Ryana Quadir, Rashedur M. Rahman.</span><br>
+        <span class="pv">International Conference on Enterprise Information Systems (ICEIS)</span>, 2011.</li>
+    </ol>
+  </section>
+
+  <!-- ===== Teaching ===== -->
+  <section id="teaching">
+    <h2>Teaching and Mentoring</h2>
+    <p>I have taught for more than a decade, in roles from teaching assistant to lecturer. As a lecturer at North South University, I taught more than 300 undergraduates. At Columbia, I was the only teaching assistant for remote students in the Columbia Video Network. At Purdue, I led weekly recitation sessions.</p>
+    <div class="cols">
+      <dl class="entries">
+        <dt>North South University, Lecturer (2016&ndash;2019)</dt>
+        <dd>CSE 311 Database Management Systems<br>CSE 215 Object-Oriented Programming with Java<br>CSE 173 Discrete Mathematics and Linear Algebra</dd>
+        <dt>Purdue University, Teaching Assistant (2020&ndash;2021)</dt>
+        <dd>CS 448 Advanced Database Implementation<br>CS 177 Python for Multimedia Objects</dd>
+      </dl>
+      <dl class="entries">
+        <dt>Columbia University, Teaching Fellow and TA (2014&ndash;2016)</dt>
+        <dd>COMS 4111 Relational Databases (Teaching Fellow)<br>COMS E6998 Fundamentals of Speech Recognition (TA)</dd>
+        <dt>North South University, Lab Instructor and TA (2009&ndash;2012)</dt>
+        <dd>CSE 115 Programming in C<br>CSE 470 Fuzzy Logic and Fuzzy Systems</dd>
+      </dl>
+    </div>
+    <h4>Courses I would develop</h4>
+    <ul class="plain">
+      <li>Computer vision for remote sensing</li>
+      <li>Vision-language models</li>
+    </ul>
+    <h4>Mentoring</h4>
+    <p>I am the most senior researcher in the Urb-X lab. I onboard new PhD students and administer the lab's GPU cluster of four NVIDIA Blackwell GPUs. I typically get new students running their own object detectors, e.g., YOLO, within hours. At North South University, I mentored undergraduate researchers who became coauthors on our papers.</p>
+  </section>
+
+  <!-- ===== Journalism ===== -->
+  <section id="journalism">
+    <h2>Journalism</h2>
+    <p>From 2011 to 2014, I was a staff writer and editor at <em>Dhaka Courier</em>, a national weekly in Bangladesh, and at its parent wire service, United News of Bangladesh. At Columbia, I completed a dual M.S. in Journalism and Computer Science, supported by the Tow Center for Digital Journalism and advised through the Brown Institute for Media Innovation. My Master's project, advised by Emily Bell and Susan McGregor, used NASA's free satellite sensor imagery and social media validation to locate and report on fires. I received an honorable mention in journalistic ethics at Columbia Journalism School. I later worked as a staff data analyst at <em>The Huffington Post</em>. Today my research brings computer vision to open-source and remote-sensing journalism.</p>
+    <h4>Selected writing</h4>
+    <ul class="plain">
+      <li><a href="https://medium.com/thebigroundtable/a-life-in-check-17d52ef5ffe4">A Life in Check</a>. <em>The Big Roundtable</em>, December 2015. Long-form narrative, edited by Michael Shapiro and Michael Hoyt.</li>
+      <li><a href="https://www.huffpost.com/archive/in/entry/poor-mans-sciences-the-survival-of-dhaka_b_7718610">Poor Man's Sciences: The Survival of Dhaka</a>. <em>The Huffington Post</em>.</li>
+      <li><a href="https://www.huffpost.com/archive/in/entry/faces-of-the-bangladeshi-economy_b_7693354">Faces of the Bangladeshi Economy</a>. <em>The Huffington Post</em>.</li>
+    </ul>
+    <p>More of my published clips are collected at <a href="https://thewindbag.com">The Windbag</a>.</p>
+  </section>
+
+  <!-- ===== Honors, talks, education ===== -->
+  <section id="honors">
+    <div class="cols">
+      <div>
+        <h2>Honors</h2>
+        <ul class="plain">
+          <li>Cover story, <em>Communications of the ACM</em>, April 2026</li>
+          <li>Annual Research Grant for Most Innovative Research (as PI), North South University, 2018</li>
+          <li>Teaching Fellowship, Department of Computer Science, Columbia University, 2015</li>
+          <li>Geffen Scholar for Innovation in Computation in Journalism, Brown Institute, Columbia University, 2014</li>
+          <li>Honorable mention in journalistic ethics, Columbia Journalism School</li>
+          <li>Gold Medal, ACM Genius Hunt, ACM Bangladesh Chapter, 2011</li>
+        </ul>
+        <h2 style="margin-top:26px">Talks</h2>
+        <ul class="plain">
+          <li>Localization of Urban Trees across the USA with Generative AI. Invited talk, Mini Symposium for the Integrated Digital Forestry Initiative, Purdue University, 2024.</li>
+          <li>Urban Trees over Time. Guest lecture, Computational Forestry Retreat, Purdue University, 2021.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Education</h2>
+        <dl class="entries" style="margin-top:-12px">
+          <dt>Purdue University</dt>
+          <dd>Ph.D. in Computer Science, expected Spring 2027<br>Advised by Daniel Aliaga</dd>
+          <dt>Columbia University</dt>
+          <dd>Dual M.S. in Journalism and Computer Science, 2016</dd>
+          <dt>North South University</dt>
+          <dd>B.S. in Computer Science and Engineering, 2011<br>Summa cum laude</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">Adnan Firoze &middot; Department of Computer Science, Purdue University &middot; <a href="mailto:afiroze@purdue.edu">afiroze@purdue.edu</a></div>
+</footer>
+
+</body>
+</html>
